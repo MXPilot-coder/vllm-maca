@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository_url": "https://github.com/vllm-project/vllm",
+    "commit": "4fd9d6a85c00ac0186aa9abbeff73fc2ac6c721e",
+    "license": "Apache-2.0"
+  },
+  "evaluator": "evaluate.py",
+  "result": "evaluation.json",
+  "command": "bash install.sh.txt ./runtime\n./runtime/venv/bin/python download_model.py ./model\nMACA_HOME=/opt/maca MACA_PATH=/opt/maca ./runtime/venv/bin/python run_trial.py --model-dir ./model --out ./trial\nMACA_HOME=/opt/maca MACA_PATH=/opt/maca ./runtime/venv/bin/python evaluate_pd.py --model-dir ./model --out ./pd-trial",
+  "fixtures": [
+    {
+      "type": "pinned model files",
+      "file_manifest": "model-manifest.json"
+    },
+    {
+      "type": "fixed HTTP requests",
+      "path": "evaluate.py"
+    },
+    {
+      "type": "fixed greedy P/D token fixture",
+      "path": "evaluate_pd.py"
+    }
+  ],
+  "cases": [
+    {
+      "id": "model_snapshot",
+      "en": "All pinned model and tokenizer file sizes and SHA-256 hashes match.",
+      "zh": "模型和分词器文件的长度及 SHA-256 均与固定清单一致。"
+    },
+    {
+      "id": "models",
+      "en": "The OpenAI-compatible model list returns the exact model ID.",
+      "zh": "OpenAI 兼容模型列表返回准确的模型 ID。"
+    },
+    {
+      "id": "completion_first",
+      "en": "The arithmetic prompt returns valid chat text and coherent token accounting.",
+      "zh": "算术提示词返回有效文本，且 token 统计自洽。"
+    },
+    {
+      "id": "completion_second",
+      "en": "The fruit prompt returns valid chat text and coherent token accounting.",
+      "zh": "水果提示词返回有效文本，且 token 统计自洽。"
+    },
+    {
+      "id": "stream_consistency",
+      "en": "SSE matches serial text and finish reason, with a [DONE] event.",
+      "zh": "SSE 与串行请求的文本和结束原因一致，且包含 [DONE]。"
+    },
+    {
+      "id": "parallel_consistency",
+      "en": "Two simultaneous requests match their respective serial replies.",
+      "zh": "两条并发请求分别匹配各自的串行回复。"
+    },
+    {
+      "id": "unknown_model",
+      "en": "An unknown model returns a structured HTTP 404.",
+      "zh": "未知模型返回结构化 HTTP 404。"
+    },
+    {
+      "id": "engine_metrics",
+      "en": "The vLLM engine reports generated tokens.",
+      "zh": "vLLM 引擎报告已生成的 token 数。"
+    },
+    {
+      "id": "gpu_execution",
+      "en": "The MetaX platform plugin initializes and mx-smi attributes VRAM to this vLLM process tree.",
+      "zh": "MetaX 平台插件激活，mx-smi 证实本轮 vLLM 进程树实际占用显存。"
+    },
+    {
+      "id": "pd_model_snapshot",
+      "en": "The same pinned model is verified before the KV trial.",
+      "zh": "KV 交接使用同一份已核验的模型快照。"
+    },
+    {
+      "id": "pd_prefill_artifacts",
+      "en": "Prefill writes one complete set of per-layer KV tensors.",
+      "zh": "Prefill 为每一层落盘一份完整的 KV 张量。"
+    },
+    {
+      "id": "pd_decode_import",
+      "en": "Decode imports the saved prefix into paged GPU cache exactly once.",
+      "zh": "Decode 向 GPU 分页缓存导入一次已保存的前缀。"
+    },
+    {
+      "id": "pd_token_parity",
+      "en": "The split path produces the exact cold greedy token sequence.",
+      "zh": "拆分路径的贪心 token 序列与冷运行完全相同。"
+    },
+    {
+      "id": "pd_gpu_execution",
+      "en": "Cold, Prefill and Decode use independent MetaX GPU process trees.",
+      "zh": "冷运行、Prefill 和 Decode 使用各自独立的沐曦 GPU 进程树。"
+    }
+  ]
+}

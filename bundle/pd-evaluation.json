@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "recorded_at": "2026-11-30T09:33:49.038427+00:00",
+  "checks": {
+    "model_snapshot": {
+      "passed": true,
+      "files_verified": 8
+    },
+    "prefill_artifacts": {
+      "passed": true,
+      "layers": 28,
+      "bytes": 14682528
+    },
+    "decode_import": {
+      "passed": true,
+      "imported_tokens": [
+        128
+      ],
+      "decode_prompt_tokens": 130,
+      "connector_log": [
+        "(EngineCore_DP0 pid=669558) INFO 11-30 09:35:57 [shared_storage_connector.py:285] External Cache Hit!",
+        "(EngineCore_DP0 pid=669558) INFO 11-30 09:35:57 [shared_storage_connector.py:177] Inject KV cache of 128 tokens to the paged memory"
+      ]
+    },
+    "token_parity": {
+      "passed": true,
+      "cold": [
+        7424,
+        9956,
+        4628,
+        11,
+        9315,
+        11,
+        323,
+        9437,
+        3421
+      ],
+      "split": [
+        7424,
+        9956,
+        4628,
+        11,
+        9315,
+        11,
+        323,
+        9437,
+        3421
+      ]
+    },
+    "gpu_execution": {
+      "passed": true,
+      "processes": {
+        "cold": [
+          {
+            "gpu_index": 0,
+            "process": "VLLM::EngineCor",
+            "allocated_mib": 9852
+          }
+        ],
+        "prefill": [
+          {
+            "gpu_index": 0,
+            "process": "VLLM::EngineCor",
+            "allocated_mib": 9842
+          }
+        ],
+        "decode": [
+          {
+            "gpu_index": 0,
+            "process": "VLLM::EngineCor",
+            "allocated_mib": 9844
+          }
+        ]
+      }
+    }
+  },
+  "execution": "single_gpu_sequential_processes",
+  "transport": "local_filesystem",
+  "model": "Qwen/Qwen3-0.6B",
+  "model_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "sources": {
+    "evaluate_pd.py": "889ed6f4459e695e05e45a6a6d8fe536022ab5b6dc8085e333a3e5e6f44aa025",
+    "run_trial.py": "a865cc29eae1a7b3157e5909c20e1f09bc9e1e0e455705069cfd18412d5c2832",
+    "evaluate.py": "f3704b52dbff34e65b46e38dbd45179b87998c360c505628764d8fef4d463aaf",
+    "model-manifest.json": "e2fe8b467ec69ca79d75b9405f7cab4a00c2ed406c9883a02632481c75d53ffc"
+  },
+  "environment": {
+    "device": "MetaX C500",
+    "visible_vram_bytes": 68283269120,
+    "maca_version": "3.3.0.15",
+    "packages": {
+      "vllm": "0.12.0",
+      "vllm-metax": "0.12.0+g9da6d9.d20260116.maca3.3.0.15.torch2.8",
+      "mcoplib": "0.3.0+maca3.3.0.15.torch2.8",
+      "torch": "2.8.0+metax3.3.0.2"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "outcome": "accepted",
+  "evaluation_sha256": "a8b4b816dcda7628e1912b88e61941f9d76547381e7c3c1dadab278e3217c86d",
+  "reused_experience_ids": [
+    "9b1f5373da27bd9b187fc4617140875ef8aef2676d00de3c9b3cac4284f3f2ab:tcp-host-staging-integrity",
+    "nanochat-maca-20261123:chunked-kv-state",
+    "vllm-metax-qwen3-c500-20261127:check-vllm-vendor-wheels"
+  ],
+  "evaluated_checks": 14,
+  "lesson_keys": [
+    "verify-external-kv-handoff"
+  ],
+  "origin": "verified_acceptance"
+}

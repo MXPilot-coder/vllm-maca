@@ -1,0 +1,13 @@
+{
+  "decision": "pass",
+  "patch_sha256": "8990ca9cacabd7da558da8128ce888ef11fb5a0747ec0108734e794dfbfe6331",
+  "reviewed_files": {
+    "model-manifest.json": "e2fe8b467ec69ca79d75b9405f7cab4a00c2ed406c9883a02632481c75d53ffc",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "run_trial.py": "a865cc29eae1a7b3157e5909c20e1f09bc9e1e0e455705069cfd18412d5c2832",
+    "evaluate.py": "f3704b52dbff34e65b46e38dbd45179b87998c360c505628764d8fef4d463aaf",
+    "install.sh.txt": "1c0e83f81f1e3753c7821eadea6ce180b3007f1dcf02a282eef8dd1b0ec5c662",
+    "download_model.py": "6dc6a97370fff27a3c01741c79d30c1342b82a249ae72d8ff97420ff8a9362a6",
+    "evaluate_pd.py": "889ed6f4459e695e05e45a6a6d8fe536022ab5b6dc8085e333a3e5e6f44aa025"
+  }
+}

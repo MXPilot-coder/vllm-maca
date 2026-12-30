@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "run_id": "ssh_4747948e-b401-493d-96a7-632bcb7d36af",
+  "source": {
+    "repository_url": "https://github.com/vllm-project/vllm",
+    "commit": "4fd9d6a85c00ac0186aa9abbeff73fc2ac6c721e",
+    "license": "Apache-2.0"
+  },
+  "evidence": {
+    "execution": "direct_ssh",
+    "status": "measured",
+    "outcome": "passed",
+    "device": "MetaX C500",
+    "maca_version": "3.3.0.15",
+    "framework_version": "2.8.0+metax3.3.0.2",
+    "recipe_sha256": "1954a5196d9ebb17958fb73bc3271658ed0f535b03fa68fc681f5ebe039799a9",
+    "checks_passed": 14
+  },
+  "files": [
+    {
+      "path": "migration.patch",
+      "kind": "source_diff",
+      "sha256": "8990ca9cacabd7da558da8128ce888ef11fb5a0747ec0108734e794dfbfe6331",
+      "size_bytes": 1816
+    },
+    {
+      "path": "self-review.json",
+      "kind": "report",
+      "sha256": "3971a9d3fbd77e54c1d87d0ae727bb65cff6b9c0de99894aa16ec2064311390f",
+      "size_bytes": 763
+    },
+    {
+      "path": "evaluation.json",
+      "kind": "correctness_report",
+      "sha256": "a8b4b816dcda7628e1912b88e61941f9d76547381e7c3c1dadab278e3217c86d",
+      "size_bytes": 4843
+    },
+    {
+      "path": "REPORT.md",
+      "kind": "report",
+      "sha256": "d2ea8c272857b7524aecde46609453d34581f439291dfadf1c78ab13c1d7f2b7",
+      "size_bytes": 1137
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "source_code",
+      "sha256": "f3704b52dbff34e65b46e38dbd45179b87998c360c505628764d8fef4d463aaf",
+      "size_bytes": 6207
+    },
+    {
+      "path": "LICENSE",
+      "kind": "license",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "sha256": "8a645ddbe5bd85d3b211a9498516735b0729b3b4756dfd1ad996a68491893941",
+      "size_bytes": 1083
+    },
+    {
+      "path": "README.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "6cf79434a0d4357fba37e816c529c26ce6adf2f63dc99aba9721153ea6d3a367",
+      "size_bytes": 1079
+    },
+    {
+      "path": "EVALUATION.md",
+      "kind": "documentation",
+      "sha256": "226f7fe82a437de0626c1843edf1edf9c51bbe722d8e2884bb94586b6077b170",
+      "size_bytes": 2363
+    },
+    {
+      "path": "EVALUATION.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "112f53519f204bafce6a7f287fcb7d6555616f216780447e299eabd54a3bc795",
+      "size_bytes": 2313
+    },
+    {
+      "path": "test-suite.json",
+      "kind": "manifest",
+      "sha256": "15d9d0ae6d0422a8a8be5df53143275bde49156754bc37567a6e06987e4c5137",
+      "size_bytes": 3659
+    },
+    {
+      "path": "model-manifest.json",
+      "kind": "manifest",
+      "sha256": "e2fe8b467ec69ca79d75b9405f7cab4a00c2ed406c9883a02632481c75d53ffc",
+      "size_bytes": 1633
+    },
+    {
+      "path": "install.sh.txt",
+      "kind": "environment",
+      "sha256": "1c0e83f81f1e3753c7821eadea6ce180b3007f1dcf02a282eef8dd1b0ec5c662",
+      "size_bytes": 2963
+    },
+    {
+      "path": "download_model.py",
+      "kind": "source_code",
+      "sha256": "6dc6a97370fff27a3c01741c79d30c1342b82a249ae72d8ff97420ff8a9362a6",
+      "size_bytes": 1490
+    },
+    {
+      "path": "run_trial.py",
+      "kind": "source_code",
+      "sha256": "a865cc29eae1a7b3157e5909c20e1f09bc9e1e0e455705069cfd18412d5c2832",
+      "size_bytes": 6277
+    },
+    {
+      "path": "evaluate_pd.py",
+      "kind": "source_code",
+      "sha256": "889ed6f4459e695e05e45a6a6d8fe536022ab5b6dc8085e333a3e5e6f44aa025",
+      "size_bytes": 7776
+    },
+    {
+      "path": "pd-evaluation.json",
+      "kind": "report",
+      "sha256": "4580afd5b702b545501ecd6738bfa01480bc2ec2612ec255173effd5d2d41ccb",
+      "size_bytes": 2474
+    },
+    {
+      "path": "pd-kv-inventory.json",
+      "kind": "report",
+      "sha256": "e6701d5a452ce8c951d8b839b9b9829be43edc427b8efaadccea9876655b07fb",
+      "size_bytes": 5649
+    },
+    {
+      "path": "maca-experience.json",
+      "kind": "report",
+      "sha256": "e4d706242c993672cd9f7b71423765beada601d6a9d148f9a46c7a938f873620",
+      "size_bytes": 855
+    },
+    {
+      "path": "maca-rsi.json",
+      "kind": "report",
+      "sha256": "f182f7c74bbca6d031e3c8e92d0e0515cd2426990a1ab798f9eb49c562bad867",
+      "size_bytes": 502
+    }
+  ],
+  "manifest_sha256": "3cdc6251856d803792b3e6beadf74cd1eafbdcdb9e7c520d7779930afd731035"
+}
